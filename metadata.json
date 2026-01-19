@@ -1,0 +1,7 @@
+{
+  "name": "TOLC Master",
+  "description": "A comprehensive study platform for TOLC exams featuring gamified tracks, AI-powered image analysis for problem solving, and social study features.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
